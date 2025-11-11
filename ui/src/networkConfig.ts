@@ -8,13 +8,13 @@ import { createNetworkConfig } from "@mysten/dapp-kit";
  * ```bash
  *  Published Objects:
  * ┌──
- * │ PackageID: 0xdbd32a4b9802fab3bca9f7c7cb339d9a88d3b271581280cb83df487ce87a65e6
+ * │ PackageID: 0x4547b4719188dffaf000363674e303e6b7009a59157e1e4963446fc098c64c68
  * │ Version: 1
- * │ Digest: bn8Vs7TgMzhyPN4GtjDdjTfufX67dErp4926bQeCSFr
+ * │ Digest: HB5Bcoo7jk5xDusnzqXNLjaLLqswLtKGAQgpUyMczWjH
  * │ Modules: arena, hero, marketplace
  * └──
  */
-const PACKAGE_ID = "";
+const PACKAGE_ID = "0x4547b4719188dffaf000363674e303e6b7009a59157e1e4963446fc098c64c68";
 
 const { networkConfig, useNetworkVariable, useNetworkVariables } =
   createNetworkConfig({
